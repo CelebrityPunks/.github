@@ -415,9 +415,11 @@ PLAN = [
 ]
 
 
-def build():
+def build(durations=None):
     scenes, bgs, t = [], [], 1.0
-    for dur, bg, dim, lines in PLAN:
+    for i, (dur, bg, dim, lines) in enumerate(PLAN):
+        if durations:
+            dur = durations[i]
         scenes.append((t, t + dur, lines))
         bgs.append((bg, dim))
         t += dur + 0.6
@@ -427,23 +429,48 @@ def build():
 m.SCENES, m.SCENE_BG, m.DURATION = build()
 
 
-def audio_filter():
+def pad_expr():
     # Slowly evolving pad: four drones (A, F, C, G) cross-fading on a 2-minute cycle.
     roots = [55.0, 43.65, 65.41, 49.0]
     parts = []
     for k, f0 in enumerate(roots):
         env = f"(0.5-0.5*cos(2*PI*mod(t-{30 * k},120)/120))"
         parts.append(f"{env}*(0.26*sin(2*PI*{f0}*t)+0.13*sin(2*PI*{f0 * 1.5}*t)+0.07*sin(2*PI*{f0 * 2}*t))")
-    expr = "(" + "+".join(parts) + ")*(0.85+0.15*sin(2*PI*0.06*t))*0.75"
+    return "(" + "+".join(parts) + ")*(0.85+0.15*sin(2*PI*0.06*t))*0.75"
+
+
+def audio_filter():
     D = m.DURATION
-    return (f"aevalsrc='{expr}|{expr}':s=48000:d={D},afade=t=in:st=0:d=4,"
+    return (f"aevalsrc='{pad_expr()}|{pad_expr()}':s=48000:d={D},afade=t=in:st=0:d=4,"
             f"afade=t=out:st={D - 6}:d=6,lowpass=f=1000,volume=0.9")
 
 
 m.audio_filter = audio_filter
 
+VO_LEAD, VO_TAIL = 0.5, 1.4   # seconds of air before / after each spoken line
+
+
+def add_voiceover(voice="af_heart", speed=1.0):
+    """Synthesise the VO, stretch scenes to fit it, and swap the audio for the mixed track."""
+    import voiceover
+    from fix_your_life_vo import VO
+    assert len(VO) == len(PLAN), (len(VO), len(PLAN))
+    work = os.path.join(os.path.dirname(HERE), "out", "vo_cache")
+    os.makedirs(work, exist_ok=True)
+    clips = voiceover.synth(VO, voice=voice, speed=speed, cache_dir=work)
+    durs = [max(p[0], c[1] + VO_LEAD + VO_TAIL) if c[1] else p[0] for p, c in zip(PLAN, clips)]
+    m.SCENES, m.SCENE_BG, m.DURATION = build(durs)
+    starts = [sc[0] + VO_LEAD for sc in m.SCENES]
+    wav = voiceover.mix(clips, starts, m.DURATION, pad_expr(), os.path.join(work, "mix.wav"), work)
+    m.audio_filter = lambda: f"amovie={wav}"
+
+
 if __name__ == "__main__":
-    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), "out", "fix_your_life.mp4")
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--vo" in sys.argv:
+        voice = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--voice=")), "af_heart")
+        add_voiceover(voice)
+    out = args[0] if args else os.path.join(os.path.dirname(HERE), "out", "fix_your_life.mp4")
     sys.argv = [sys.argv[0], out]
     print(f"duration: {m.DURATION / 60:.1f} min, {len(m.SCENES)} scenes")
     m.main()
