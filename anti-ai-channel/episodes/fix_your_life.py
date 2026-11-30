@@ -447,10 +447,10 @@ def audio_filter():
 
 m.audio_filter = audio_filter
 
-VO_LEAD, VO_TAIL = 0.5, 1.4   # seconds of air before / after each spoken line
+VO_LEAD, VO_TAIL = 0.5, 1.15   # seconds of air before / after each spoken line
 
 
-def add_voiceover(voice="af_heart", speed=1.0):
+def add_voiceover(voice="af_heart", speed=0.94):
     """Synthesise the VO, stretch scenes to fit it, and swap the audio for the mixed track."""
     import voiceover
     from fix_your_life_vo import VO
@@ -469,7 +469,8 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if "--vo" in sys.argv:
         voice = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--voice=")), "af_heart")
-        add_voiceover(voice)
+        speed = float(next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--speed=")), 0.94))
+        add_voiceover(voice, speed)
     out = args[0] if args else os.path.join(os.path.dirname(HERE), "out", "fix_your_life.mp4")
     sys.argv = [sys.argv[0], out]
     print(f"duration: {m.DURATION / 60:.1f} min, {len(m.SCENES)} scenes")

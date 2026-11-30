@@ -25,7 +25,7 @@ def synth(lines, voice="af_heart", speed=1.0, cache_dir=None):
         if not text.strip():
             out.append((np.zeros(0, dtype=np.float32), 0.0))
             continue
-        path = os.path.join(cache_dir, f"{i:02d}_{voice}.wav") if cache_dir else None
+        path = os.path.join(cache_dir, f"{i:02d}_{voice}_{speed:.2f}.wav") if cache_dir else None
         if path and os.path.exists(path):
             samples, _ = sf.read(path, dtype="float32")
         else:
