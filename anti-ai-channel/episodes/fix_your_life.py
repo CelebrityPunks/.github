@@ -292,8 +292,8 @@ def title(num, sub):  # 5-second section card
 
 PLAN = [
     # COLD OPEN
-    (8, "feed", 0.55, [L("You're probably going to quit.", 0.4, 80, FONT_BOLD, style="type"),
-                       L("Most resolutions are dead by February.", 4.0, 54, FONT_LIGHT)]),
+    (9, "feed", 0.55, [L("New Year's resolutions are stupid.", 0.4, 80, FONT_BOLD, style="type"),
+                       L("At least, the way most people make them.", 4.6, 54, FONT_LIGHT)]),
     (14, "calendar", 1.0, SP),
     (10, "ink", 0.75, [L("Not because you're lazy.", 0.4, 76, FONT_BOLD),
                        L("Because you're trying to change", 3.2, 64, FONT_LIGHT),

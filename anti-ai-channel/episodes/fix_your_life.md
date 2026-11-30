@@ -11,7 +11,7 @@ The video works on its own as text and visuals. To add a voiceover, record or ge
 ## Voiceover script
 
 **0:00 · Cold open**
-You're probably going to quit your New Year's resolution. Most people do. The gym is packed in January and back to normal by February. That's not because people are lazy. They're trying to change the wrong thing.
+New Year's resolutions are stupid. At least, the way most people make them: because everyone else does, as a status game, hyped up for two weeks. The gym is packed in January and back to normal by February. That's not because people are lazy. They're trying to change the wrong thing.
 This is a breakdown of Dan Koe's letter, "How to fix your entire life in 1 day." It has seven ideas, one protocol, and takes one day. Let's go.
 
 **0:54 · I. You're not the person who would be there**
