@@ -195,6 +195,10 @@ TEXT_BAND = _text_band()
 BLACK = Image.new("RGB", (W, H), BG)
 
 
+# backgrounds that draw their own text/diagrams and should not be dimmed by the text band
+NO_BAND = {"logo"}
+
+
 def render_frame(i):
     t = i / FPS
     img = Image.new("RGB", (W, H), BG)
@@ -206,7 +210,7 @@ def render_frame(i):
             visuals.BACKGROUNDS[name](img, local, dur)
             fade = ease(local / 0.8) * (1 - ease((t - (sc[1] - 1.0)) / 1.0))
             img = Image.blend(BLACK, img, dim * fade)
-            if name != "logo":
+            if name not in NO_BAND:
                 img = Image.composite(img, BLACK, TEXT_BAND)
             draw_scene(img, sc, t)
     # subtle vignette + grain
