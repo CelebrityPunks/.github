@@ -268,11 +268,15 @@ def main():
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out,
     ]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    # render in bounded batches so finished frames can't pile up in memory
+    # faster than ffmpeg encodes them (unbounded imap got the encoder OOM-killed)
+    batch = FPS * 2
     with Pool() as pool:
-        for i, frame in enumerate(pool.imap(_frame_bytes, range(n), chunksize=8)):
-            p.stdin.write(frame)
-            if i % (FPS * 10) == 0:
-                print(f"  {i // FPS:>3}s / {int(DURATION)}s", flush=True)
+        for start in range(0, n, batch):
+            for frame in pool.map(_frame_bytes, range(start, min(n, start + batch)), chunksize=4):
+                p.stdin.write(frame)
+            if start % (FPS * 10) == 0:
+                print(f"  {start // FPS:>3}s / {int(DURATION)}s", flush=True)
     p.stdin.close()
     p.wait()
     print("done:", out)
