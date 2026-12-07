@@ -1,0 +1,1032 @@
+{
+ "words": [
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 0.05,
+   "f": 2,
+   "span": 0
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 0.286,
+   "f": 9,
+   "span": 0
+  },
+  {
+   "w": "oh",
+   "raw": "oh",
+   "t": 0.521,
+   "f": 16,
+   "span": 0
+  },
+  {
+   "w": "six",
+   "raw": "six,",
+   "t": 0.757,
+   "f": 23,
+   "span": 0
+  },
+  {
+   "w": "beside",
+   "raw": "beside",
+   "t": 0.992,
+   "f": 30,
+   "span": 0
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 1.463,
+   "f": 44,
+   "span": 0
+  },
+  {
+   "w": "onon",
+   "raw": "Onon",
+   "t": 1.699,
+   "f": 51,
+   "span": 0
+  },
+  {
+   "w": "river",
+   "raw": "River,",
+   "t": 2.17,
+   "f": 65,
+   "span": 0
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 2.861,
+   "f": 86,
+   "span": 1
+  },
+  {
+   "w": "mongol",
+   "raw": "Mongol",
+   "t": 3.133,
+   "f": 94,
+   "span": 1
+  },
+  {
+   "w": "clans",
+   "raw": "clans",
+   "t": 3.678,
+   "f": 110,
+   "span": 1
+  },
+  {
+   "w": "chose",
+   "raw": "chose",
+   "t": 3.951,
+   "f": 119,
+   "span": 1
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 4.223,
+   "f": 127,
+   "span": 1
+  },
+  {
+   "w": "ruler",
+   "raw": "ruler.",
+   "t": 4.768,
+   "f": 143,
+   "span": 1
+  },
+  {
+   "w": "his",
+   "raw": "His",
+   "t": 5.733,
+   "f": 172,
+   "span": 2
+  },
+  {
+   "w": "name",
+   "raw": "name",
+   "t": 6.023,
+   "f": 181,
+   "span": 2
+  },
+  {
+   "w": "was",
+   "raw": "was",
+   "t": 6.312,
+   "f": 189,
+   "span": 2
+  },
+  {
+   "w": "temujin",
+   "raw": "Temujin.",
+   "t": 6.602,
+   "f": 198,
+   "span": 2
+  },
+  {
+   "w": "they",
+   "raw": "They",
+   "t": 7.691,
+   "f": 231,
+   "span": 3
+  },
+  {
+   "w": "called",
+   "raw": "called",
+   "t": 7.962,
+   "f": 239,
+   "span": 3
+  },
+  {
+   "w": "him",
+   "raw": "him",
+   "t": 8.504,
+   "f": 255,
+   "span": 3
+  },
+  {
+   "w": "genghis",
+   "raw": "Genghis",
+   "t": 8.776,
+   "f": 263,
+   "span": 3
+  },
+  {
+   "w": "khan",
+   "raw": "Khan.",
+   "t": 9.318,
+   "f": 280,
+   "span": 3
+  },
+  {
+   "w": "seventeen",
+   "raw": "Seventeen",
+   "t": 10.009,
+   "f": 300,
+   "span": 4
+  },
+  {
+   "w": "years",
+   "raw": "years",
+   "t": 10.741,
+   "f": 322,
+   "span": 4
+  },
+  {
+   "w": "later",
+   "raw": "later,",
+   "t": 10.985,
+   "f": 330,
+   "span": 4
+  },
+  {
+   "w": "his",
+   "raw": "his",
+   "t": 11.693,
+   "f": 351,
+   "span": 5
+  },
+  {
+   "w": "riders",
+   "raw": "riders",
+   "t": 11.92,
+   "f": 358,
+   "span": 5
+  },
+  {
+   "w": "were",
+   "raw": "were",
+   "t": 12.375,
+   "f": 371,
+   "span": 5
+  },
+  {
+   "w": "fighting",
+   "raw": "fighting",
+   "t": 12.603,
+   "f": 378,
+   "span": 5
+  },
+  {
+   "w": "five",
+   "raw": "five",
+   "t": 13.058,
+   "f": 392,
+   "span": 5
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 13.285,
+   "f": 399,
+   "span": 5
+  },
+  {
+   "w": "kilometres",
+   "raw": "kilometres",
+   "t": 13.74,
+   "f": 412,
+   "span": 5
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 14.65,
+   "f": 439,
+   "span": 5
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 14.877,
+   "f": 446,
+   "span": 5
+  },
+  {
+   "w": "west",
+   "raw": "west.",
+   "t": 15.105,
+   "f": 453,
+   "span": 5
+  },
+  {
+   "w": "first",
+   "raw": "First,",
+   "t": 15.752,
+   "f": 473,
+   "span": 6
+  },
+  {
+   "w": "northern",
+   "raw": "northern",
+   "t": 16.04,
+   "f": 481,
+   "span": 6
+  },
+  {
+   "w": "china",
+   "raw": "China.",
+   "t": 16.616,
+   "f": 498,
+   "span": 6
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 17.412,
+   "f": 522,
+   "span": 7
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 17.678,
+   "f": 530,
+   "span": 7
+  },
+  {
+   "w": "fifteen",
+   "raw": "fifteen,",
+   "t": 17.944,
+   "f": 538,
+   "span": 7
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 18.475,
+   "f": 554,
+   "span": 7
+  },
+  {
+   "w": "jin",
+   "raw": "Jin",
+   "t": 18.741,
+   "f": 562,
+   "span": 7
+  },
+  {
+   "w": "capital",
+   "raw": "capital",
+   "t": 19.007,
+   "f": 570,
+   "span": 7
+  },
+  {
+   "w": "fell",
+   "raw": "fell.",
+   "t": 19.804,
+   "f": 594,
+   "span": 7
+  },
+  {
+   "w": "today",
+   "raw": "Today",
+   "t": 20.29,
+   "f": 609,
+   "span": 8
+  },
+  {
+   "w": "we",
+   "raw": "we",
+   "t": 20.812,
+   "f": 624,
+   "span": 8
+  },
+  {
+   "w": "call",
+   "raw": "call",
+   "t": 21.073,
+   "f": 632,
+   "span": 8
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 21.333,
+   "f": 640,
+   "span": 8
+  },
+  {
+   "w": "beijing",
+   "raw": "Beijing.",
+   "t": 21.594,
+   "f": 648,
+   "span": 8
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 22.536,
+   "f": 676,
+   "span": 9
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 22.75,
+   "f": 683,
+   "span": 9
+  },
+  {
+   "w": "governor",
+   "raw": "governor",
+   "t": 22.964,
+   "f": 689,
+   "span": 9
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 23.607,
+   "f": 708,
+   "span": 9
+  },
+  {
+   "w": "otrar",
+   "raw": "Otrar",
+   "t": 23.821,
+   "f": 715,
+   "span": 9
+  },
+  {
+   "w": "killed",
+   "raw": "killed",
+   "t": 24.25,
+   "f": 727,
+   "span": 9
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 24.678,
+   "f": 740,
+   "span": 9
+  },
+  {
+   "w": "caravan",
+   "raw": "caravan",
+   "t": 24.892,
+   "f": 747,
+   "span": 9
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 25.535,
+   "f": 766,
+   "span": 9
+  },
+  {
+   "w": "mongol",
+   "raw": "Mongol",
+   "t": 25.749,
+   "f": 772,
+   "span": 9
+  },
+  {
+   "w": "merchants",
+   "raw": "merchants.",
+   "t": 26.178,
+   "f": 785,
+   "span": 9
+  },
+  {
+   "w": "genghis",
+   "raw": "Genghis",
+   "t": 27.026,
+   "f": 811,
+   "span": 10
+  },
+  {
+   "w": "answered",
+   "raw": "answered",
+   "t": 27.648,
+   "f": 829,
+   "span": 10
+  },
+  {
+   "w": "with",
+   "raw": "with",
+   "t": 28.271,
+   "f": 848,
+   "span": 10
+  },
+  {
+   "w": "war",
+   "raw": "war.",
+   "t": 28.582,
+   "f": 857,
+   "span": 10
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 29.113,
+   "f": 873,
+   "span": 11
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 29.361,
+   "f": 881,
+   "span": 11
+  },
+  {
+   "w": "twenty",
+   "raw": "twenty,",
+   "t": 29.61,
+   "f": 888,
+   "span": 11
+  },
+  {
+   "w": "bukhara",
+   "raw": "Bukhara",
+   "t": 30.107,
+   "f": 903,
+   "span": 11
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 30.852,
+   "f": 926,
+   "span": 11
+  },
+  {
+   "w": "samarkand",
+   "raw": "Samarkand",
+   "t": 31.101,
+   "f": 933,
+   "span": 11
+  },
+  {
+   "w": "fell",
+   "raw": "fell.",
+   "t": 31.846,
+   "f": 955,
+   "span": 11
+  },
+  {
+   "w": "his",
+   "raw": "His",
+   "t": 32.515,
+   "f": 975,
+   "span": 12
+  },
+  {
+   "w": "generals",
+   "raw": "generals",
+   "t": 32.744,
+   "f": 982,
+   "span": 12
+  },
+  {
+   "w": "rode",
+   "raw": "rode",
+   "t": 33.432,
+   "f": 1003,
+   "span": 12
+  },
+  {
+   "w": "around",
+   "raw": "around",
+   "t": 33.661,
+   "f": 1010,
+   "span": 12
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 34.119,
+   "f": 1024,
+   "span": 12
+  },
+  {
+   "w": "caspian",
+   "raw": "Caspian",
+   "t": 34.348,
+   "f": 1030,
+   "span": 12
+  },
+  {
+   "w": "sea",
+   "raw": "Sea,",
+   "t": 35.036,
+   "f": 1051,
+   "span": 12
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 35.485,
+   "f": 1065,
+   "span": 13
+  },
+  {
+   "w": "beat",
+   "raw": "beat",
+   "t": 35.714,
+   "f": 1071,
+   "span": 13
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 35.942,
+   "f": 1078,
+   "span": 13
+  },
+  {
+   "w": "rus",
+   "raw": "Rus",
+   "t": 36.171,
+   "f": 1085,
+   "span": 13
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 36.4,
+   "f": 1092,
+   "span": 13
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 36.628,
+   "f": 1099,
+   "span": 13
+  },
+  {
+   "w": "kalka",
+   "raw": "Kalka",
+   "t": 36.857,
+   "f": 1106,
+   "span": 13
+  },
+  {
+   "w": "river",
+   "raw": "River",
+   "t": 37.314,
+   "f": 1119,
+   "span": 13
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 37.772,
+   "f": 1133,
+   "span": 13
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 38.0,
+   "f": 1140,
+   "span": 13
+  },
+  {
+   "w": "twentythree",
+   "raw": "twenty-three.",
+   "t": 38.229,
+   "f": 1147,
+   "span": 13
+  },
+  {
+   "w": "he",
+   "raw": "He",
+   "t": 39.335,
+   "f": 1180,
+   "span": 14
+  },
+  {
+   "w": "died",
+   "raw": "died",
+   "t": 39.58,
+   "f": 1187,
+   "span": 14
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 39.826,
+   "f": 1195,
+   "span": 14
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 40.071,
+   "f": 1202,
+   "span": 14
+  },
+  {
+   "w": "twentyseven",
+   "raw": "twenty-seven,",
+   "t": 40.317,
+   "f": 1210,
+   "span": 14
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 41.299,
+   "f": 1239,
+   "span": 14
+  },
+  {
+   "w": "war",
+   "raw": "war",
+   "t": 41.544,
+   "f": 1246,
+   "span": 14
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 41.79,
+   "f": 1254,
+   "span": 14
+  },
+  {
+   "w": "western",
+   "raw": "western",
+   "t": 42.035,
+   "f": 1261,
+   "span": 14
+  },
+  {
+   "w": "china",
+   "raw": "China.",
+   "t": 42.526,
+   "f": 1276,
+   "span": 14
+  },
+  {
+   "w": "his",
+   "raw": "His",
+   "t": 43.437,
+   "f": 1303,
+   "span": 15
+  },
+  {
+   "w": "grave",
+   "raw": "grave",
+   "t": 43.717,
+   "f": 1311,
+   "span": 15
+  },
+  {
+   "w": "has",
+   "raw": "has",
+   "t": 43.996,
+   "f": 1320,
+   "span": 15
+  },
+  {
+   "w": "never",
+   "raw": "never",
+   "t": 44.276,
+   "f": 1328,
+   "span": 15
+  },
+  {
+   "w": "been",
+   "raw": "been",
+   "t": 44.835,
+   "f": 1345,
+   "span": 15
+  },
+  {
+   "w": "found",
+   "raw": "found.",
+   "t": 45.114,
+   "f": 1353,
+   "span": 15
+  },
+  {
+   "w": "his",
+   "raw": "His",
+   "t": 45.814,
+   "f": 1374,
+   "span": 16
+  },
+  {
+   "w": "grandsons",
+   "raw": "grandsons",
+   "t": 46.152,
+   "f": 1385,
+   "span": 16
+  },
+  {
+   "w": "kept",
+   "raw": "kept",
+   "t": 46.827,
+   "f": 1405,
+   "span": 16
+  },
+  {
+   "w": "going",
+   "raw": "going.",
+   "t": 47.165,
+   "f": 1415,
+   "span": 16
+  },
+  {
+   "w": "by",
+   "raw": "By",
+   "t": 47.723,
+   "f": 1432,
+   "span": 17
+  },
+  {
+   "w": "twelve",
+   "raw": "twelve",
+   "t": 47.927,
+   "f": 1438,
+   "span": 17
+  },
+  {
+   "w": "seventynine",
+   "raw": "seventy-nine,",
+   "t": 48.131,
+   "f": 1444,
+   "span": 17
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 48.947,
+   "f": 1468,
+   "span": 17
+  },
+  {
+   "w": "empire",
+   "raw": "empire",
+   "t": 49.151,
+   "f": 1475,
+   "span": 17
+  },
+  {
+   "w": "covered",
+   "raw": "covered",
+   "t": 49.763,
+   "f": 1493,
+   "span": 17
+  },
+  {
+   "w": "about",
+   "raw": "about",
+   "t": 50.374,
+   "f": 1511,
+   "span": 17
+  },
+  {
+   "w": "twenty",
+   "raw": "twenty",
+   "t": 50.782,
+   "f": 1523,
+   "span": 17
+  },
+  {
+   "w": "four",
+   "raw": "four",
+   "t": 51.19,
+   "f": 1536,
+   "span": 17
+  },
+  {
+   "w": "million",
+   "raw": "million",
+   "t": 51.394,
+   "f": 1542,
+   "span": 17
+  },
+  {
+   "w": "square",
+   "raw": "square",
+   "t": 51.802,
+   "f": 1554,
+   "span": 17
+  },
+  {
+   "w": "kilometres",
+   "raw": "kilometres.",
+   "t": 52.006,
+   "f": 1560,
+   "span": 17
+  },
+  {
+   "w": "no",
+   "raw": "No",
+   "t": 53.242,
+   "f": 1597,
+   "span": 18
+  },
+  {
+   "w": "connected",
+   "raw": "connected",
+   "t": 53.45,
+   "f": 1604,
+   "span": 18
+  },
+  {
+   "w": "land",
+   "raw": "land",
+   "t": 54.074,
+   "f": 1622,
+   "span": 18
+  },
+  {
+   "w": "empire",
+   "raw": "empire",
+   "t": 54.282,
+   "f": 1628,
+   "span": 18
+  },
+  {
+   "w": "has",
+   "raw": "has",
+   "t": 54.907,
+   "f": 1647,
+   "span": 18
+  },
+  {
+   "w": "ever",
+   "raw": "ever",
+   "t": 55.115,
+   "f": 1653,
+   "span": 18
+  },
+  {
+   "w": "been",
+   "raw": "been",
+   "t": 55.531,
+   "f": 1666,
+   "span": 18
+  },
+  {
+   "w": "bigger",
+   "raw": "bigger.",
+   "t": 55.739,
+   "f": 1672,
+   "span": 18
+  }
+ ],
+ "beats": [
+  0,
+  2,
+  4,
+  6,
+  9,
+  10,
+  12,
+  14,
+  15,
+  16,
+  18
+ ],
+ "spans": [
+  [
+   0.05,
+   2.641,
+   "In twelve oh six, beside the Onon River,"
+  ],
+  [
+   2.861,
+   5.313,
+   "the Mongol clans chose one ruler."
+  ],
+  [
+   5.733,
+   7.471,
+   "His name was Temujin."
+  ],
+  [
+   7.691,
+   9.589,
+   "They called him Genghis Khan."
+  ],
+  [
+   10.009,
+   11.473,
+   "Seventeen years later,"
+  ],
+  [
+   11.693,
+   15.332,
+   "his riders were fighting five thousand kilometres to the west."
+  ],
+  [
+   15.752,
+   17.192,
+   "First, northern China."
+  ],
+  [
+   17.412,
+   20.07,
+   "In twelve fifteen, the Jin capital fell."
+  ],
+  [
+   20.29,
+   22.116,
+   "Today we call it Beijing."
+  ],
+  [
+   22.536,
+   26.606,
+   "Then a governor at Otrar killed a caravan of Mongol merchants."
+  ],
+  [
+   27.026,
+   28.893,
+   "Genghis answered with war."
+  ],
+  [
+   29.113,
+   32.095,
+   "In twelve twenty, Bukhara and Samarkand fell."
+  ],
+  [
+   32.515,
+   35.265,
+   "His generals rode around the Caspian Sea,"
+  ],
+  [
+   35.485,
+   38.915,
+   "and beat the Rus at the Kalka River in twelve twenty-three."
+  ],
+  [
+   39.335,
+   43.017,
+   "He died in twelve twenty-seven, at war in western China."
+  ],
+  [
+   43.437,
+   45.394,
+   "His grave has never been found."
+  ],
+  [
+   45.814,
+   47.503,
+   "His grandsons kept going."
+  ],
+  [
+   47.723,
+   52.822,
+   "By twelve seventy-nine, the empire covered about twenty four million square kilometres."
+  ],
+  [
+   53.242,
+   56.155,
+   "No connected land empire has ever been bigger."
+  ]
+ ],
+ "duration": 56.58
+}

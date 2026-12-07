@@ -1,0 +1,113 @@
+{
+ "spans": [
+  [
+   0.05,
+   2.641,
+   "In twelve oh six, beside the Onon River,"
+  ],
+  [
+   2.861,
+   5.313,
+   "the Mongol clans chose one ruler."
+  ],
+  [
+   5.733,
+   7.471,
+   "His name was Temujin."
+  ],
+  [
+   7.691,
+   9.589,
+   "They called him Genghis Khan."
+  ],
+  [
+   10.009,
+   11.473,
+   "Seventeen years later,"
+  ],
+  [
+   11.693,
+   15.332,
+   "his riders were fighting five thousand kilometres to the west."
+  ],
+  [
+   15.752,
+   17.192,
+   "First, northern China."
+  ],
+  [
+   17.412,
+   20.07,
+   "In twelve fifteen, the Jin capital fell."
+  ],
+  [
+   20.29,
+   22.116,
+   "Today we call it Beijing."
+  ],
+  [
+   22.536,
+   26.606,
+   "Then a governor at Otrar killed a caravan of Mongol merchants."
+  ],
+  [
+   27.026,
+   28.893,
+   "Genghis answered with war."
+  ],
+  [
+   29.113,
+   32.095,
+   "In twelve twenty, Bukhara and Samarkand fell."
+  ],
+  [
+   32.515,
+   35.265,
+   "His generals rode around the Caspian Sea,"
+  ],
+  [
+   35.485,
+   38.915,
+   "and beat the Rus at the Kalka River in twelve twenty-three."
+  ],
+  [
+   39.335,
+   43.017,
+   "He died in twelve twenty-seven, at war in western China."
+  ],
+  [
+   43.437,
+   45.394,
+   "His grave has never been found."
+  ],
+  [
+   45.814,
+   47.503,
+   "His grandsons kept going."
+  ],
+  [
+   47.723,
+   52.822,
+   "By twelve seventy-nine, the empire covered about twenty four million square kilometres."
+  ],
+  [
+   53.242,
+   56.155,
+   "No connected land empire has ever been bigger."
+  ]
+ ],
+ "beats": [
+  0,
+  2,
+  4,
+  6,
+  9,
+  10,
+  12,
+  14,
+  15,
+  16,
+  18
+ ],
+ "duration": 56.58
+}
