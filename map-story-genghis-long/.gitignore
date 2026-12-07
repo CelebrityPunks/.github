@@ -1,0 +1,12 @@
+atlas_cache/
+geo/
+fonts/
+__pycache__/
+vo.wav
+out_atlas_preview.png
+out/seg*.mp4
+out/video.mp4
+out/map-story.mp4
+out/genghis_khan_long.mp4
+out/mix.wav
+out/list.txt
