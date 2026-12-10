@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: M; src: url(fonts/Montserrat-600.ttf); }
+  html, body { margin: 0; width: 540px; height: 960px; overflow: hidden; background: #000; }
+  #c { position: absolute; left: 0; top: 0; width: 540px; height: 960px; }
+  #cap { position: absolute; left: 0; right: 0; top: 650px; text-align: center; font-family: M, sans-serif;
+         font-size: 46px; line-height: 1.12; letter-spacing: 0.5px; color: #fff; text-transform: uppercase;
+         -webkit-text-stroke: 9px #000; paint-order: stroke fill; padding: 0 30px; }
+  #cap span { display: inline-block; margin: 0 7px; }
+  #cap .hi { color: #ffd23c; }
+  #cap .pop { display: inline-block; transform: scale(1.12); }
+  #tag { position: absolute; top: 120px; left: 0; right: 0; text-align: center; font-family: M, sans-serif;
+         font-size: 30px; color: #fff; -webkit-text-stroke: 6px #000; paint-order: stroke fill; opacity: 0; }
+</style></head>
+<body>
+<canvas id="c"></canvas>
+<div id="tag"></div>
+<div id="cap"></div>
+<script type="module" src="scene.js"></script>
+</body></html>

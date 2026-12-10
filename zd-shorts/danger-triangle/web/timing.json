@@ -1,0 +1,627 @@
+{
+ "spans": [
+  [
+   0.25,
+   2.786,
+   "This is why you should never pop a pimple here."
+  ],
+  [
+   3.086,
+   5.674,
+   "Doctors call this area the danger triangle."
+  ],
+  [
+   5.974,
+   8.93,
+   "The veins here don't only drain down into your neck."
+  ],
+  [
+   9.23,
+   10.893,
+   "Some connect up, past your eye,"
+  ],
+  [
+   11.013,
+   13.395,
+   "to a space behind it called the cavernous sinus,"
+  ],
+  [
+   13.515,
+   14.725,
+   "right next to your brain."
+  ],
+  [
+   15.025,
+   18.635,
+   "When you squeeze a pimple, you can push bacteria deeper under the skin."
+  ],
+  [
+   18.935,
+   22.647,
+   "In rare cases, an infection here can travel up those veins,"
+  ],
+  [
+   22.767,
+   24.742,
+   "and cause a blood clot behind your eye."
+  ],
+  [
+   25.042,
+   28.145,
+   "Before antibiotics, it was almost always fatal."
+  ],
+  [
+   28.445,
+   30.339,
+   "Today it's treatable, and very rare."
+  ],
+  [
+   30.639,
+   33.731,
+   "So if a spot here gets red and swollen, leave it alone,"
+  ],
+  [
+   33.851,
+   35.374,
+   "and see a doctor if it spreads."
+  ]
+ ],
+ "words": [
+  {
+   "w": "This",
+   "t": 0.25,
+   "line": 0
+  },
+  {
+   "w": "is",
+   "t": 0.461,
+   "line": 0
+  },
+  {
+   "w": "why",
+   "t": 0.673,
+   "line": 0
+  },
+  {
+   "w": "you",
+   "t": 0.884,
+   "line": 0
+  },
+  {
+   "w": "should",
+   "t": 1.095,
+   "line": 0
+  },
+  {
+   "w": "never",
+   "t": 1.307,
+   "line": 0
+  },
+  {
+   "w": "pop",
+   "t": 1.729,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "t": 1.941,
+   "line": 0
+  },
+  {
+   "w": "pimple",
+   "t": 2.152,
+   "line": 0
+  },
+  {
+   "w": "here.",
+   "t": 2.575,
+   "line": 0
+  },
+  {
+   "w": "Doctors",
+   "t": 3.086,
+   "line": 1
+  },
+  {
+   "w": "call",
+   "t": 3.518,
+   "line": 1
+  },
+  {
+   "w": "this",
+   "t": 3.733,
+   "line": 1
+  },
+  {
+   "w": "area",
+   "t": 3.949,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "t": 4.38,
+   "line": 1
+  },
+  {
+   "w": "danger",
+   "t": 4.596,
+   "line": 1
+  },
+  {
+   "w": "triangle.",
+   "t": 5.027,
+   "line": 1
+  },
+  {
+   "w": "The",
+   "t": 5.974,
+   "line": 2
+  },
+  {
+   "w": "veins",
+   "t": 6.22,
+   "line": 2
+  },
+  {
+   "w": "here",
+   "t": 6.467,
+   "line": 2
+  },
+  {
+   "w": "don't",
+   "t": 6.713,
+   "line": 2
+  },
+  {
+   "w": "only",
+   "t": 6.959,
+   "line": 2
+  },
+  {
+   "w": "drain",
+   "t": 7.452,
+   "line": 2
+  },
+  {
+   "w": "down",
+   "t": 7.698,
+   "line": 2
+  },
+  {
+   "w": "into",
+   "t": 7.944,
+   "line": 2
+  },
+  {
+   "w": "your",
+   "t": 8.437,
+   "line": 2
+  },
+  {
+   "w": "neck.",
+   "t": 8.683,
+   "line": 2
+  },
+  {
+   "w": "Some",
+   "t": 9.23,
+   "line": 3
+  },
+  {
+   "w": "connect",
+   "t": 9.467,
+   "line": 3
+  },
+  {
+   "w": "up,",
+   "t": 9.942,
+   "line": 3
+  },
+  {
+   "w": "past",
+   "t": 10.18,
+   "line": 3
+  },
+  {
+   "w": "your",
+   "t": 10.418,
+   "line": 3
+  },
+  {
+   "w": "eye,",
+   "t": 10.655,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "t": 11.013,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "t": 11.183,
+   "line": 4
+  },
+  {
+   "w": "space",
+   "t": 11.353,
+   "line": 4
+  },
+  {
+   "w": "behind",
+   "t": 11.523,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "t": 11.864,
+   "line": 4
+  },
+  {
+   "w": "called",
+   "t": 12.034,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "t": 12.374,
+   "line": 4
+  },
+  {
+   "w": "cavernous",
+   "t": 12.544,
+   "line": 4
+  },
+  {
+   "w": "sinus,",
+   "t": 13.055,
+   "line": 4
+  },
+  {
+   "w": "right",
+   "t": 13.515,
+   "line": 5
+  },
+  {
+   "w": "next",
+   "t": 13.757,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "t": 13.999,
+   "line": 5
+  },
+  {
+   "w": "your",
+   "t": 14.241,
+   "line": 5
+  },
+  {
+   "w": "brain.",
+   "t": 14.483,
+   "line": 5
+  },
+  {
+   "w": "When",
+   "t": 15.025,
+   "line": 6
+  },
+  {
+   "w": "you",
+   "t": 15.215,
+   "line": 6
+  },
+  {
+   "w": "squeeze",
+   "t": 15.405,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "t": 15.595,
+   "line": 6
+  },
+  {
+   "w": "pimple,",
+   "t": 15.785,
+   "line": 6
+  },
+  {
+   "w": "you",
+   "t": 16.165,
+   "line": 6
+  },
+  {
+   "w": "can",
+   "t": 16.355,
+   "line": 6
+  },
+  {
+   "w": "push",
+   "t": 16.545,
+   "line": 6
+  },
+  {
+   "w": "bacteria",
+   "t": 16.735,
+   "line": 6
+  },
+  {
+   "w": "deeper",
+   "t": 17.495,
+   "line": 6
+  },
+  {
+   "w": "under",
+   "t": 17.875,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "t": 18.255,
+   "line": 6
+  },
+  {
+   "w": "skin.",
+   "t": 18.445,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "t": 18.935,
+   "line": 7
+  },
+  {
+   "w": "rare",
+   "t": 19.182,
+   "line": 7
+  },
+  {
+   "w": "cases,",
+   "t": 19.43,
+   "line": 7
+  },
+  {
+   "w": "an",
+   "t": 19.925,
+   "line": 7
+  },
+  {
+   "w": "infection",
+   "t": 20.172,
+   "line": 7
+  },
+  {
+   "w": "here",
+   "t": 20.915,
+   "line": 7
+  },
+  {
+   "w": "can",
+   "t": 21.162,
+   "line": 7
+  },
+  {
+   "w": "travel",
+   "t": 21.41,
+   "line": 7
+  },
+  {
+   "w": "up",
+   "t": 21.905,
+   "line": 7
+  },
+  {
+   "w": "those",
+   "t": 22.152,
+   "line": 7
+  },
+  {
+   "w": "veins,",
+   "t": 22.399,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "t": 22.767,
+   "line": 8
+  },
+  {
+   "w": "cause",
+   "t": 22.986,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "t": 23.206,
+   "line": 8
+  },
+  {
+   "w": "blood",
+   "t": 23.425,
+   "line": 8
+  },
+  {
+   "w": "clot",
+   "t": 23.645,
+   "line": 8
+  },
+  {
+   "w": "behind",
+   "t": 23.864,
+   "line": 8
+  },
+  {
+   "w": "your",
+   "t": 24.303,
+   "line": 8
+  },
+  {
+   "w": "eye.",
+   "t": 24.523,
+   "line": 8
+  },
+  {
+   "w": "Before",
+   "t": 25.042,
+   "line": 9
+  },
+  {
+   "w": "antibiotics,",
+   "t": 25.456,
+   "line": 9
+  },
+  {
+   "w": "it",
+   "t": 26.49,
+   "line": 9
+  },
+  {
+   "w": "was",
+   "t": 26.697,
+   "line": 9
+  },
+  {
+   "w": "almost",
+   "t": 26.904,
+   "line": 9
+  },
+  {
+   "w": "always",
+   "t": 27.317,
+   "line": 9
+  },
+  {
+   "w": "fatal.",
+   "t": 27.731,
+   "line": 9
+  },
+  {
+   "w": "Today",
+   "t": 28.445,
+   "line": 10
+  },
+  {
+   "w": "it's",
+   "t": 28.824,
+   "line": 10
+  },
+  {
+   "w": "treatable,",
+   "t": 29.013,
+   "line": 10
+  },
+  {
+   "w": "and",
+   "t": 29.581,
+   "line": 10
+  },
+  {
+   "w": "very",
+   "t": 29.771,
+   "line": 10
+  },
+  {
+   "w": "rare.",
+   "t": 30.15,
+   "line": 10
+  },
+  {
+   "w": "So",
+   "t": 30.639,
+   "line": 11
+  },
+  {
+   "w": "if",
+   "t": 30.86,
+   "line": 11
+  },
+  {
+   "w": "a",
+   "t": 31.081,
+   "line": 11
+  },
+  {
+   "w": "spot",
+   "t": 31.302,
+   "line": 11
+  },
+  {
+   "w": "here",
+   "t": 31.523,
+   "line": 11
+  },
+  {
+   "w": "gets",
+   "t": 31.743,
+   "line": 11
+  },
+  {
+   "w": "red",
+   "t": 31.964,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 32.185,
+   "line": 11
+  },
+  {
+   "w": "swollen,",
+   "t": 32.406,
+   "line": 11
+  },
+  {
+   "w": "leave",
+   "t": 32.848,
+   "line": 11
+  },
+  {
+   "w": "it",
+   "t": 33.069,
+   "line": 11
+  },
+  {
+   "w": "alone,",
+   "t": 33.29,
+   "line": 11
+  },
+  {
+   "w": "and",
+   "t": 33.851,
+   "line": 12
+  },
+  {
+   "w": "see",
+   "t": 34.042,
+   "line": 12
+  },
+  {
+   "w": "a",
+   "t": 34.232,
+   "line": 12
+  },
+  {
+   "w": "doctor",
+   "t": 34.422,
+   "line": 12
+  },
+  {
+   "w": "if",
+   "t": 34.803,
+   "line": 12
+  },
+  {
+   "w": "it",
+   "t": 34.993,
+   "line": 12
+  },
+  {
+   "w": "spreads.",
+   "t": 35.184,
+   "line": 12
+  }
+ ],
+ "duration": 36.57
+}
